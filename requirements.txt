@@ -2,7 +2,7 @@
 streamlit>=1.35.0
 
 # ---------- Audio input (YouTube / uploaded files) ----------
-yt-dlp>=2024.5.27
+yt-dlp
 pydub>=0.25.1
 
 # ---------- Transcription (local Whisper) ----------
